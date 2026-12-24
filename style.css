@@ -1,0 +1,36 @@
+﻿body {
+    font-family: sans-serif;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+nav a {
+    margin-right: 16px;
+}
+
+section {
+    margin-top: 60px;
+}
+
+img {
+    max-width: 100%;
+}
+body {
+    background: #faf7f0;
+    color: #222;
+}
+
+a {
+    color: #b0462f;
+}
+
+nav {
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+img {
+    border-radius: 8px;
+}
